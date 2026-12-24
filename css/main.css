@@ -1569,12 +1569,6 @@ header.header {
   display: inline-block;
   margin: 0 5px;
 }
-.busuanzi-count #busuanzi_container_site_uv {
-  display: none;
-}
-.busuanzi-count #busuanzi_container_site_pv {
-  display: none;
-}
 @-moz-keyframes icon-animate {
   0%, 100% {
     transform: scale(1);
@@ -2013,9 +2007,6 @@ header.header {
 .post-meta-break {
   flex-basis: 100%;
   height: 0;
-}
-#busuanzi_container_page_pv {
-  display: none;
 }
 .post-nav {
   border-top: 1px solid #eee;
@@ -2774,4 +2765,26 @@ mjx-container[display='true'] + br {
 }
 .post-toc ol {
   font-size: 16px;
+}
+p {
+  max-height: 100%;
+}
+p {
+  -webkit-text-size-adjust: none;
+}
+.post-body img:not(.emoji) {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  cursor: zoom-in;
+  transition: box-shadow 0.25s ease;
+}
+.post-body img:not(.emoji):hover {
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+}
+.footer {
+  display: none;
 }
